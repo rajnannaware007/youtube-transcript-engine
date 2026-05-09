@@ -1,0 +1,33 @@
+# Secrets
+.env
+cookies.txt
+
+# Downloaded media (large binary files)
+audio/
+output/
+test_output/
+*.m4a
+*.webm
+*.mp3
+*.mp4
+
+# Archive & state
+audio_archive.txt
+
+# Binaries
+ffmpeg.exe
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp folders
+New folder/
